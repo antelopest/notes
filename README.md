@@ -2,4 +2,4 @@
 
 ## WSL
 
-* (Install node)[/wsl/node-install.md]
+* [Install node](/wsl/node-install.md)
